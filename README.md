@@ -281,3 +281,7 @@ Open http://localhost:8080/admin/login/ and log in with the superuser you create
 | `OIDC_RP_CLIENT_ID` | no | `postbot` | Keycloak client ID |
 | `OIDC_RP_CLIENT_SECRET` | yes | — | Keycloak client secret |
 | `LDAP_ADMIN_GROUP_DN` | no | — | Group DN whose members get `BotAdmin` (matched by `cn`) |
+
+
+### test
+test
