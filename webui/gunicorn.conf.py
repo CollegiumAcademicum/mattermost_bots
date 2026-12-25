@@ -9,3 +9,6 @@ loglevel = os.environ.get("GUNICORN_LOG_LEVEL", "info")
 accesslog = "-"
 errorlog = "-"
 worker_tmp_dir = "/dev/shm"
+# The visitor's address (from Caddy), not Caddy's own. %(U)s is the path without the query
+# string: on the login callback that holds Keycloak's one-time code.
+access_log_format = '%({x-forwarded-for}i)s "%(m)s %(U)s" %(s)s %(b)s %(L)ss'
